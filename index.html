@@ -3,21 +3,22 @@
 <head>
     <meta charset="utf-8">
     <link rel="stylesheet" href="murasaki-style.css">
+    <link rel="stylesheet" href="index-custom.css">
     <title>Kocho no Chatroom/Mewspace</title>
 </head>
 
 <body>
     <div class="page">
-        <div class="page-header" style="width: 100%;margin-bottom: var(--m-space-1);"> <!--header lol-->
-            <div class="card" style="width: 100%;">
+        <div class="page-header chatroom-header"> <!--header lol-->
+            <div class="card chatroom-header-card">
                 <div class="card-body">
-                    <div style="float: left;"> <!--title stuff-->
-                        <h1 class="display-1 mt-2" style="font-family: EdoSZ;font-weight: normal;line-height: 3rem;font-size: 3rem">
-                            <img src="img/logos/general.png" style="height:4rem;padding-left: 20px;">
+                    <div class="chatroom-brand"> <!--title stuff-->
+                        <h1 class="display-1 mt-2 chatroom-title">
+                            <img src="img/logos/general.png" class="chatroom-logo">
                             Kocho no Yakuza
                         </h1>
                     </div>
-                    <div class="page-header__actions" style="float:right;line-height: 0px;margin-top: 25px;">
+                    <div class="page-header__actions chatroom-actions">
                         <!--top right small panel-->
                         <button class="btn btn-outline">Settings</button>
                     </div>
@@ -25,7 +26,7 @@
             </div>
 
         </div>
-        <iframe style="width:100%;height:52rem;border: none;" src="loginpage.html" id="kyosdih">
+        <iframe class="chatroom-frame" src="loginpage.html" id="kyosdih">
 
 
         </iframe>
