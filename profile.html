@@ -1,0 +1,60 @@
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="murasaki-style.css">
+</head>
+
+<body>
+    <div class="page__content">
+
+        <header class="page-header">
+            <div class="d-flex flex-wrap gap-3 items-center justify-start ">
+                <span class="avatar avatar--3xl avatar--circle avatar--primary">
+                    <img class="avatar__img" src="img/KIRYU.jpeg" alt="usericon">
+                </span>
+                <h1 class="display-1">
+                    <span id="character_name">John Yakuza</span>
+                </h1>
+                <h6 class="h6" id="flutter_handle">+LikeA_Dragon</h6>
+            </div>
+        </header>
+        <hr class="m-divider">
+        <div class="card m-6">
+            <div class="card-body">
+                <h1 class="h1">Profile Changes</h1>
+                <hr class="m-divider">
+                <div class="d-flex flex-column gap-4">
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label class="form-label">Character Name</label>
+                            <input placeholder="Last Name, First Name" type="text" class="form-control">
+                            <button type="button" class="btn btn-secondary">Save</button>
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label">Flutter Handle</label>
+                            <input placeholder="Latin characters only" type="text" class="form-control">
+                            <button type="button" class="btn btn-secondary">Save</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="form-field ">
+                            <label class="form-label">Avatar Upload</label>
+                            <label class="m-file-upload ">
+                                <input accept="image/*" type="file" class="m-file-upload__input">
+                                <span class="m-file-upload__body">
+                                    <span class="m-file-upload__icon" aria-hidden="true" b-13zjtswthg="">⬆</span>
+                                    <span class="m-file-upload__prompt" b-13zjtswthg="">Drop an image or browse</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div style="text-align: center;"><button class="btn btn-danger">Delete Character Account</button></div>
+    </div>
+</body>
+
+</html>
